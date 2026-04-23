@@ -2,7 +2,7 @@
 $host = "localhost";
 $user = "root";
 $pass = "";
-$db   = "serkom_pesan"; // database kamu
+$db   = "serkom_abangfahri"; // database utama proyek serkom_abangfahri
 
 $koneksi = mysqli_connect($host, $user, $pass, $db);
 
